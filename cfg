@@ -1,0 +1,11 @@
+setgid 65535
+setuid 65535
+nserver 8.8.8.8
+nscache 65536
+log /var/log/3proxy.log D
+rotate 30
+logformat "L%t %U %C %R %c %r %i %o %T"
+auth strong
+users den:CL:omura
+proxy -p3128 -i0.0.0.0
+socks -p1080 -i0.0.0.0
